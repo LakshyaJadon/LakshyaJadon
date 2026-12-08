@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="214" viewBox="0 0 840 214" role="img" aria-label="GitHub Activity Snapshot for LakshyaJadon">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; }
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="838" height="212" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+
+  <!-- Card header -->
+  <text x="36" y="36" class="mono" font-size="11" font-weight="600" letter-spacing="1.8" fill="#8b949e">GITHUB SNAPSHOT</text>
+  <text x="804" y="36" text-anchor="end" class="mono" font-size="11" fill="#8b949e">Updated 2026-12-04 · @LakshyaJadon</text>
+
+  <line x1="36" y1="48" x2="804" y2="48" stroke="#21262d" stroke-width="1"/>
+
+  <!-- Metrics row -->
+
+  <text x="36" y="72" class="mono" font-size="10.5" font-weight="600" letter-spacing="1.2" fill="#8b949e">PUBLIC REPOS</text>
+  <text x="36" y="103" class="sans" font-size="26" font-weight="700" letter-spacing="-0.5" fill="#f0f6fc">1</text>
+  <text x="36" y="122" class="sans" font-size="12" font-weight="400" fill="#8b949e">Owned repositories</text>
+  <text x="228" y="72" class="mono" font-size="10.5" font-weight="600" letter-spacing="1.2" fill="#8b949e">STARS EARNED</text>
+  <text x="228" y="103" class="sans" font-size="26" font-weight="700" letter-spacing="-0.5" fill="#f0f6fc">0</text>
+  <text x="228" y="122" class="sans" font-size="12" font-weight="400" fill="#8b949e">Across public repos</text>
+  <text x="420" y="72" class="mono" font-size="10.5" font-weight="600" letter-spacing="1.2" fill="#8b949e">FOLLOWERS</text>
+  <text x="420" y="103" class="sans" font-size="26" font-weight="700" letter-spacing="-0.5" fill="#f0f6fc">0</text>
+  <text x="420" y="122" class="sans" font-size="12" font-weight="400" fill="#8b949e">0 following</text>
+  <text x="612" y="72" class="mono" font-size="10.5" font-weight="600" letter-spacing="1.2" fill="#8b949e">MEMBER SINCE</text>
+  <text x="612" y="103" class="sans" font-size="26" font-weight="700" letter-spacing="-0.5" fill="#f0f6fc">2022</text>
+  <text x="612" y="122" class="sans" font-size="12" font-weight="400" fill="#8b949e">4 yrs on GitHub</text>
+  <line x1="212" y1="62" x2="212" y2="122" stroke="#21262d" stroke-width="1"/>
+  <line x1="404" y1="62" x2="404" y2="122" stroke="#21262d" stroke-width="1"/>
+  <line x1="596" y1="62" x2="596" y2="122" stroke="#21262d" stroke-width="1"/>
+
+  <line x1="36" y1="138" x2="804" y2="138" stroke="#21262d" stroke-width="1"/>
+
+  <!-- Bottom section -->
+
+  <text x="36" y="158" class="mono" font-size="10.5" font-weight="600" letter-spacing="1.2" fill="#8b949e">CORE STACK &amp; FOCUS</text>
+  <text x="36" y="185" class="mono" font-size="11.5" fill="#8b949e"><tspan fill="#58a6ff" font-weight="600">Web</tspan>  React · JS/TS · Node · Tailwind</text>
+  <text x="336" y="185" class="mono" font-size="11.5" fill="#8b949e"><tspan fill="#58a6ff" font-weight="600">DSA</tspan>  C++ · Java · Python</text>
+  <text x="580" y="185" class="mono" font-size="11.5" fill="#8b949e"><tspan fill="#58a6ff" font-weight="600">Core</tspan>  OOP · DBMS · OS · Git</text>
+</svg>

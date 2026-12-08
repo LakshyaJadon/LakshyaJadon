@@ -1,76 +1,52 @@
-<div align="center">
-
-# 🌌 LAKSHYA JADON
-### *Architecting the Digital Cosmos*
+<a href="https://linkedin.com/in/lakshya-jadon-517597279"><img src="assets/hero.svg" width="100%" alt="Lakshya Jadon: BCA '27 student building full-stack web apps, DSA solutions and software systems."></a>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&weight=700&size=24&pause=1000&color=9D57FF&center=true&vCenter=true&width=500&lines=FULL+STACK+DEVELOPER;3D+GRAPHICS+ENGINEER;CREATIVE+ALCHEMIST;VIBE+CODER" alt="Typing SVG" />
+<a href="mailto:lakshyajadon1104@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/l-email.svg"><img src="assets/light/l-email.svg" height="34" alt="Email"></picture></a>
+<a href="https://linkedin.com/in/lakshya-jadon-517597279"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/l-linkedin.svg"><img src="assets/light/l-linkedin.svg" height="34" alt="LinkedIn"></picture></a>
+<a href="https://www.instagram.com/lakshya_jadon_11/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/l-instagram.svg"><img src="assets/light/l-instagram.svg" height="34" alt="Instagram"></picture></a>
+<a href="https://github.com/LakshyaJadon"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/l-github.svg"><img src="assets/light/l-github.svg" height="34" alt="GitHub"></picture></a>
 </p>
 
----
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/now.svg"><img src="assets/light/now.svg" width="100%" alt="Now: Building full-stack web apps, grinding DSA & studying CS fundamentals at LPU — open to internships."></picture>
+<br><br>
 
-![Banner](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Welcome%20to%20my%20Universe&fontSize=40&animation=fadeIn&fontAlignY=35&desc=Blending%20Precision%20with%20Imagination&descAlign=60)
-
----
-
-### 💫 THE VISION
-
-I specialize in constructing immersive digital environments where **advanced logic** meets **cinematic aesthetics**. My philosophy centers on "Vibe Coding"—the seamless integration of technical mastery and intuitive creative flow.
-
-**Currently Elevating:**
-- 🔭 **Sigma 6.0** | Masterclass in Full Stack Engineering
-- ⚛️ **React 19** | Scalable Architectural Patterns
-- 📐 **Shader Artistry** | GLSL & Three.js Excellence
-
----
-
-### 🛠️ COGNITIVE TOOLKIT
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/s01.svg"><img src="assets/light/s01.svg" width="100%" alt="01 / PILLARS — Engineering Pillars"></picture>
 
 <p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=react,threejs,js,html,css,vite,git,github,vscode,ps&theme=dark" />
-  </a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/p-web.svg"><img src="assets/light/p-web.svg" width="32%" alt="Full-Stack Web: Interactive React & TypeScript interfaces backed by clean Node.js APIs and databases."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/p-dsa.svg"><img src="assets/light/p-dsa.svg" width="32%" alt="DSA & Algorithms: Consistent problem solving across graphs, trees, DP, and time-space optimization."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/p-systems.svg"><img src="assets/light/p-systems.svg" width="32%" alt="Systems & Core CS: Solid computer science foundations in OOP, relational DBMS, OS concepts & Git."></picture>
 </p>
+<br>
 
-<table align="center">
-  <tr>
-    <td align="center"><b>Core Development</b></td>
-    <td align="center"><b>Visual Engineering</b></td>
-    <td align="center"><b>Architecture & Ops</b></td>
-  </tr>
-  <tr>
-    <td>React 19, JS (ES6+), HTML5/CSS3</td>
-    <td>Three.js, GLSL, GSAP, WebGL</td>
-    <td>Vite, Zustand, Git, GitHub</td>
-  </tr>
-</table>
-
----
-
-### 🌌 ANALYTICS
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/s02.svg"><img src="assets/light/s02.svg" width="100%" alt="02 / CAPABILITIES — What I Build & Solve"></picture>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=LakshyaJadon&show_icons=true&theme=nightowl&hide_border=true" alt="GitHub Stats" height="180px" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=LakshyaJadon&layout=compact&theme=nightowl&hide_border=true" alt="Top Languages" height="180px" />
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/sv-frontend.svg"><img src="assets/light/sv-frontend.svg" width="32%" alt="Frontend & React"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/sv-backend.svg"><img src="assets/light/sv-backend.svg" width="32%" alt="Backend & APIs"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/sv-ui.svg"><img src="assets/light/sv-ui.svg" width="32%" alt="Modern UI & Styling"></picture>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=LakshyaJadon&theme=nightowl&hide_border=true" alt="GitHub Streak" />
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/sv-dsa.svg"><img src="assets/light/sv-dsa.svg" width="32%" alt="Data Structures"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/sv-algo.svg"><img src="assets/light/sv-algo.svg" width="32%" alt="Algorithms & Logic"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/sv-core.svg"><img src="assets/light/sv-core.svg" width="32%" alt="CS & Dev Workflow"></picture>
 </p>
+<br>
 
----
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/s03.svg"><img src="assets/light/s03.svg" width="100%" alt="03 / STACK — Tools I Ship With"></picture>
 
-### 📬 THE NEXUS
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/stack.svg"><img src="assets/light/stack.svg" width="100%" alt="React, TypeScript, JavaScript, Next.js, Node.js, Tailwind, HTML5, CSS3, C++, Java, Python, PostgreSQL, MongoDB, Git, GitHub, Docker"></picture>
+<br><br>
 
-<p align="center">
-<a href="https://linkedin.com/in/lakshya-jadon-517597279" target="blank"><img align="center" src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://www.instagram.com/lakshya_jadon_11/" target="blank"><img align="center" src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
-<a href="mailto:lakshya.jadon@example.com" target="blank"><img align="center" src="https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge&logo=icloud&logoColor=white" alt="Email" /></a>
-</p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/s04.svg"><img src="assets/light/s04.svg" width="100%" alt="04 / ACTIVITY — Building in Public"></picture>
 
-<div align="center">
-  <i>"Transforming abstract code into palpable digital reality."</i><br>
-  <b>⚡ EST. 2024 | LAKSHYA JADON ⚡</b>
-</div>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/telemetry.svg"><img src="assets/light/telemetry.svg" width="100%" alt="Live GitHub telemetry and metrics"></picture>
+<br>
 
-</div>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LakshyaJadon/LakshyaJadon/output/snake-dark.svg"><img src="https://raw.githubusercontent.com/LakshyaJadon/LakshyaJadon/output/snake-light.svg" width="100%" alt="Contribution graph being eaten by an orange snake"></picture>
+<br><br>
+
+<a href="mailto:lakshyajadon1104@gmail.com"><img src="assets/cta.svg" width="100%" alt="Open for internships and collaborations — Get in touch"></a>
+
+<!-- Graphics generated by tools/build.py with embedded Geist, GeistMono & Oxanium fonts. -->
